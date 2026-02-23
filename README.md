@@ -1,30 +1,28 @@
-# 📅 Calendário 2026 em Lua
+# Calendar 2026 (Lua)
 
-Este projeto gera um calendário completo do ano de **2026**, com destaque para **finais de semana** e **feriados nacionais do Brasil**.  
-O calendário é produzido em **HTML estilizado com CSS** e exibido em **3 colunas por linha** para melhor visualização.
+## 📌 Description (EN)
+This project is a **calendar application for the year 2026**, developed using **Lua**.  
+It applies date logic, loops, and control structures to display calendar information.
 
----
+This project highlights adaptability by using a **less common programming language**.
 
-## 🚀 Funcionalidades
-- Geração automática de todos os meses do ano.
-- Destaque em **vermelho** para finais de semana.
-- Destaque em **verde** para feriados nacionais.
-- Legenda abaixo de cada mês listando os feriados com seus nomes.
-- Layout em **3 colunas por linha** (Janeiro, Fevereiro e Março juntos, etc).
-- Exportação para HTML e possibilidade de conversão para PDF.
+## 📌 Descrição (PT-BR)
+Este projeto é uma **aplicação de calendário para o ano de 2026**, desenvolvida em **Lua**.  
+Utiliza lógica de datas, laços de repetição e estruturas de controle para exibir informações do calendário.
 
----
+O projeto demonstra adaptabilidade ao utilizar uma **linguagem menos comum**.
 
-## 🛠️ Tecnologias
-- **Lua**: linguagem usada para gerar o calendário.
-- **HTML + CSS**: para visualização no navegador.
-- **wkhtmltopdf** ou navegador (Chrome/Edge/Firefox): para exportar em PDF.
+## 🚀 Technologies
+- Lua  
 
----
+## 🎯 What I Learned
+- Control structures and loops in Lua  
+- Date and calendar logic  
+- Writing clean and readable scripts  
+- Applying programming fundamentals in a new language  
 
-## 📂 Como usar
-1. Instale o interpretador [Lua](https://www.lua.org/download.html).
-2. Salve o código em um arquivo chamado `calendario.lua`.
-3. Execute no terminal:
+## ▶️ How to Run
+1. Clone this repository  
+2. Run the Lua script using:
    ```bash
-   lua calendario.lua
+   lua main.lua
